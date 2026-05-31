@@ -1,0 +1,2 @@
+# Bu proje Python'un standart tkinter kütüphanesi ile çalışır.
+# Ekstra pip paketi gerektirmez.
